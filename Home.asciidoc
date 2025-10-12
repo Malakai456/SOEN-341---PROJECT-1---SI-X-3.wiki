@@ -1,8 +1,8 @@
-# Welcome to the SOEN-341---PROJECT-1- wiki!# 
+# Welcome to the SOEN-341 PROJECT WIKI
 
-# RECORD OF MEETINGS# 
+## RECORD OF MEETINGS
 -----------------------------------------------------------
-## FOR SPRINT 
+FOR SPRINT 
 20/9/25:
 -DISCORD MEETING
 Talked about overview of project, how to separate the task, how to use GitHub
@@ -44,5 +44,7 @@ DISCORD MEETING:
 Talked about buy button QR and calendar functions
 From 6:00 - 8:30
 Members: Souhail, Rahman## 
+
+
 
 
