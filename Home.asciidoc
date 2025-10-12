@@ -2,7 +2,7 @@
 
 ## RECORD OF MEETINGS
 -----------------------------------------------------------
-FOR SPRINT 
+FOR SPRINT 1
 20/9/25:
 -DISCORD MEETING
 Talked about overview of project, how to separate the task, how to use GitHub
