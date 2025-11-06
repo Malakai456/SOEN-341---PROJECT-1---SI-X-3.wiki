@@ -19,31 +19,66 @@ FOR SPRINT 2
 27/9/25:
 -DISCORD MEETING
 Talked about user stories to complete for sprint 2, who is assigned which task, and listed questions for TA to clarify during weekly meeting
-From 1:40 - 3:00
+From 13:40 - 15:00
 Members: Everyone
 
 7/10/25:
 DISCORD MEETING:
 Talked about how progress so far, reassigned some tasks, changed some user stories in order to better define tasks
-From 2:00 - 2:40
+From 14:00 - 14:40
 Members: Everyone
 
 9/10/25:
 IN PERSON MEETING:
 Talked about current database and how it works, backend and how it works, 
-From 3:00 - 4:00
+From 15:00 - 16:00
 Members: Jean, Jennifer, Ali, Idriss
 
 IN PERSON MEETING:
 Talked about current frontend and html functions and what was left to do
-From 1:00 - 1:40
+From 13:00 - 13:40
 Members: Sarah, Serena
 
 10/10/25:
 DISCORD MEETING:
 Talked about buy button QR and calendar functions
-From 6:00 - 8:30
+From 18:00 - 20:30
 Members: Souhail, Rahman
+
+-------------------------------------------------------------------------------------------
+FOR SPRINT 3 
+19/10/25
+-DISCORD MEETING
+Talked about user stories to complete for sprint 3, distributed tasks amongst members, and listed questions for TA to clarify during weekly meeting
+From 15:40 - 16:00
+Members: Everyone
+
+23/10/25:
+-IN PERSON
+Spoke about to create as additional Core Feature for Sprint 4
+From 13:45- 14:00
+Members: Jean, Jennifer, Ali, Serena, Sarah
+
+27/10/25:
+-DISCORD MEETING
+Worked collaboratively on front end for Sprint 3
+From  19:00- 1:00
+Members: Sarah, Serena
+
+28/10/25
+-DISCORD MEETING
+Worked collaboratively on backend for sprint 3 
+From 1: - 1:40
+Members: Souhail, Rahman, Idriss, Jean
+
+04/11/25
+DISCORD MEETING:
+Talked about who does the rest of the work left
+From 16:00 - 16:30
+Members: Everyone
+
+
+
 
 
 
